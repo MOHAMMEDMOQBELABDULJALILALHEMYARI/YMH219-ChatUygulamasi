@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="chat1/chat1.csproj" />
+  <Project Path="chat2/chat2.csproj" />
+</Solution>
